@@ -1,0 +1,98 @@
+{
+  "app": {
+    "title": "RentEased"
+  },
+  "actions": {
+    "save": "Enregistrer",
+    "cancel": "Annuler"
+  },
+  "errors": {
+    "unexpected": "Une erreur est survenue. Veuillez réessayer.",
+    "network": "Erreur réseau. Vérifiez votre connexion et réessayez.",
+    "unauthorized": "Votre session a expiré. Veuillez vous reconnecter."
+  },
+  "home": {
+    "title": "Pour commencer, modifiez le fichier page.tsx.",
+    "looking_for": "Vous cherchez un point de départ ou plus d'instructions ? Rendez-vous sur",
+    "templates": "Modèles",
+    "or": "ou le",
+    "learning": "Apprentissage",
+    "center": "centre.",
+    "deploy": "Déployer maintenant",
+    "docs": "Documentation"
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "pricing": "Tarification",
+    "about": "À propos",
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "switch_mode": "Changer de mode",
+    "toggle_mode": "Basculer le mode couleur"
+  },
+  "login": {
+    "welcome": "Bon retour !",
+    "subtitle": "Connectez-vous pour continuer.",
+    "oauth_prefix": "Se connecter avec",
+    "or": "Ou continuer avec",
+    "email_label": "Email ou téléphone",
+    "password_label": "Mot de passe",
+    "forgot_password": "Mot de passe oublié ?",
+    "submit": "Connexion",
+    "no_account": "Pas de compte ? Inscrivez-vous"
+  },
+  "signup": {
+    "title": "Créer votre compte",
+    "subtitle": "Rejoignez RentEased aujourd'hui.",
+    "oauth_prefix": "S'inscrire avec",
+    "or": "Ou s'inscrire avec un email",
+    "name_label": "Nom complet",
+    "email_label": "Email",
+    "password_label": "Mot de passe",
+    "submit": "Créer un compte",
+    "have_account": "Vous avez déjà un compte ? Connectez-vous"
+  },
+  "features_page": {
+    "title": "Fonctionnalités",
+    "subtitle": "Tout ce dont vous avez besoin pour gérer vos locations.",
+    "list": {
+      "1": {
+        "title": "Annonce Facile",
+        "desc": "Publiez vos biens en quelques minutes."
+      },
+      "2": {
+        "title": "Paiements Sécurisés",
+        "desc": "Collecte de loyer automatisée et sécurisée."
+      },
+      "3": {
+        "title": "Utilisateurs Vérifiés",
+        "desc": "Vérification d'identité pour votre tranquillité d'esprit."
+      }
+    }
+  },
+  "pricing_page": {
+    "title": "Tarification",
+    "subtitle": "Tarification simple et transparente.",
+    "free": {
+      "title": "Gratuit",
+      "price": "0€",
+      "desc": "Pour les petits propriétaires"
+    },
+    "pro": {
+      "title": "Pro",
+      "price": "29€",
+      "desc": "Pour les portefeuilles en croissance"
+    },
+    "enterprise": {
+      "title": "Entreprise",
+      "price": "Sur mesure",
+      "desc": "Pour les grandes agences"
+    },
+    "select": "Choisir ce plan"
+  },
+  "about_page": {
+    "title": "À Propos",
+    "subtitle": "Nous simplifions la gestion immobilière.",
+    "content": "RentEased a été fondé pour faciliter la location pour tous. Notre plateforme connecte les propriétaires et les locataires de manière transparente."
+  }
+}

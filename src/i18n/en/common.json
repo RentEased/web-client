@@ -1,0 +1,98 @@
+{
+  "app": {
+    "title": "RentEased"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "errors": {
+    "unexpected": "Something went wrong. Please try again.",
+    "network": "Network error. Check your connection and try again.",
+    "unauthorized": "Your session expired. Please sign in again."
+  },
+  "home": {
+    "title": "To get started, edit the page.tsx file.",
+    "looking_for": "Looking for a starting point or more instructions? Head over to",
+    "templates": "Templates",
+    "or": "or the",
+    "learning": "Learning",
+    "center": "center.",
+    "deploy": "Deploy Now",
+    "docs": "Documentation"
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "about": "About Us",
+    "login": "Log In",
+    "signup": "Sign Up",
+    "switch_mode": "Switch color mode",
+    "toggle_mode": "Toggle color mode"
+  },
+  "login": {
+    "welcome": "Welcome back!",
+    "subtitle": "Sign in to your account to continue.",
+    "oauth_prefix": "Log in with",
+    "or": "Or continue with",
+    "email_label": "Email or Phone",
+    "password_label": "Password",
+    "forgot_password": "Forgot Password?",
+    "submit": "Login",
+    "no_account": "Don't have an account? Sign up"
+  },
+  "signup": {
+    "title": "Create your account",
+    "subtitle": "Join RentEased today.",
+    "oauth_prefix": "Sign up with",
+    "or": "Or sign up with email",
+    "name_label": "Full Name",
+    "email_label": "Email",
+    "password_label": "Password",
+    "submit": "Create Account",
+    "have_account": "Already have an account? Log in"
+  },
+  "features_page": {
+    "title": "Features",
+    "subtitle": "Everything you need to manage your rentals.",
+    "list": {
+      "1": {
+        "title": "Easy Listing",
+        "desc": "List your properties in minutes."
+      },
+      "2": {
+        "title": "Secure Payments",
+        "desc": "Automated and secure rent collection."
+      },
+      "3": {
+        "title": "Verified Users",
+        "desc": "Identity verification for peace of mind."
+      }
+    }
+  },
+  "pricing_page": {
+    "title": "Pricing",
+    "subtitle": "Simple transparent pricing.",
+    "free": {
+      "title": "Free",
+      "price": "$0",
+      "desc": "For small landlords"
+    },
+    "pro": {
+      "title": "Pro",
+      "price": "$29",
+      "desc": "For growing portfolios"
+    },
+    "enterprise": {
+      "title": "Enterprise",
+      "price": "Custom",
+      "desc": "For large agencies"
+    },
+    "select": "Choose Plan"
+  },
+  "about_page": {
+    "title": "About Us",
+    "subtitle": "We are simplifying property management.",
+    "content": "RentEased was founded to make renting easier for everyone. Our platform connects landlords and tenants seamlessly."
+  }
+}

@@ -1,0 +1,98 @@
+{
+    "app": {
+        "title": "RentEased"
+    },
+    "actions": {
+        "save": "保存",
+        "cancel": "取消"
+    },
+    "errors": {
+        "unexpected": "出错了。请重试。",
+        "network": "网络错误。请检查您的连接并重试。",
+        "unauthorized": "您的会话已过期。请重新登录。"
+    },
+    "home": {
+        "title": "要开始，请编辑 page.tsx 文件。",
+        "looking_for": "寻找起点或更多说明？前往",
+        "templates": "模板",
+        "or": "或",
+        "learning": "学习",
+        "center": "中心。",
+        "deploy": "立即部署",
+        "docs": "文档"
+    },
+    "nav": {
+        "features": "功能",
+        "pricing": "定价",
+        "about": "关于我们",
+        "login": "登录",
+        "signup": "注册",
+        "switch_mode": "切换模式",
+        "toggle_mode": "切换颜色模式"
+    },
+    "login": {
+        "welcome": "欢迎回来！",
+        "subtitle": "请登录以继续。",
+        "oauth_prefix": "登录方式",
+        "or": "或者继续使用",
+        "email_label": "电子邮件或电话",
+        "password_label": "密码",
+        "forgot_password": "忘记密码？",
+        "submit": "登录",
+        "no_account": "还没有账号？注册"
+    },
+    "signup": {
+        "title": "创建您的账户",
+        "subtitle": "立即加入 RentEased。",
+        "oauth_prefix": "注册方式",
+        "or": "或使用电子邮件注册",
+        "name_label": "全名",
+        "email_label": "电子邮件",
+        "password_label": "密码",
+        "submit": "创建账户",
+        "have_account": "已有账户？登录"
+    },
+    "features_page": {
+        "title": "功能",
+        "subtitle": "管理租赁所需的一切。",
+        "list": {
+            "1": {
+                "title": "轻松上市",
+                "desc": "几分钟内发布您的房产。"
+            },
+            "2": {
+                "title": "安全支付",
+                "desc": "自动化且安全的租金收取。"
+            },
+            "3": {
+                "title": "认证用户",
+                "desc": "身份验证，让您更安心。"
+            }
+        }
+    },
+    "pricing_page": {
+        "title": "定价",
+        "subtitle": "简单透明的定价。",
+        "free": {
+            "title": "免费",
+            "price": "¥0",
+            "desc": "适合小型房东"
+        },
+        "pro": {
+            "title": "专业版",
+            "price": "¥199",
+            "desc": "适合增长中的资产组合"
+        },
+        "enterprise": {
+            "title": "企业版",
+            "price": "定制",
+            "desc": "适合大型代理机构"
+        },
+        "select": "选择计划"
+    },
+    "about_page": {
+        "title": "关于我们",
+        "subtitle": "我们致力于简化物业管理。",
+        "content": "RentEased 成立的初衷是让租赁对每个人都更容易。我们的平台无缝连接房东和租户。"
+    }
+}

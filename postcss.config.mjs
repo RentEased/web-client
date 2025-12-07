@@ -1,7 +1,5 @@
-const config = {
-  plugins: {
-    "@tailwindcss/postcss": {},
-  },
-};
+import {getConfig} from "reshaped/config/postcss";
 
-export default config;
+const config = getConfig({themeMediaCSSPath: "media.css"})
+config.plugins["@tailwindcss/postcss"] = {}
+export default config
